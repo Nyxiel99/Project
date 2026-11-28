@@ -1,0 +1,163 @@
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color: #F5F3EE;
+}
+.blog{
+    width: 100%;
+    height: 230px;
+    color: #BE6D54;
+    background-color: #0B322B;
+font-size: 40px;
+display: flex;
+justify-content: center;
+align-items: center;
+padding-right: 800px;
+}
+.posts{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    width: 65%;
+    margin-top: 10px;
+    margin-left: 80px;
+    ul{
+        display: flex;
+        gap: 30px;
+    }
+}
+.posts ul a:nth-child(2):hover {
+  color: #BE6D54;
+}
+
+.posts ul a:nth-child(3):hover {
+  color: #BE6D54;
+}
+.posts ul a:nth-child(1){
+    color: #BE6D54;
+}
+.Girl{
+    display: flex;
+   width: 50%;
+    height: 350px;
+    position: relative;
+    margin-top: 10px;
+    background-color: white;
+
+    .left{
+        width: 100%;
+        height: 100%;
+background-image: url("/assests/Girl2.avif");
+background-size: cover;
+background-position: center;
+    }
+
+    .right{
+        display: flex;
+        align-items: center;
+        margin-left: 10px;
+        cursor: pointer;
+      h1,p{
+          color: #414141; 
+        
+      }  
+  
+    }
+  .fa-ellipsis-vertical{
+        position: absolute;
+        right: 0;
+        cursor: pointer;
+    }
+    &:hover{
+        .right h1,p{
+            color: #BE6D54;
+        }
+    }
+}
+.Pumpkin{
+    display: flex;
+    width: 50%;
+    height: 350px;
+    position: relative;
+    background-color: white;
+
+    .left{
+        width: 100%;
+        height: 100%;
+background-image: url("/assests/pumpkin2.avif");
+background-size: cover;
+background-position: center;
+    }
+
+    .right{
+         display: flex;
+        align-items: center;
+        margin-left: 10px;
+        cursor: pointer;
+      h1,p{
+          color: #414141; 
+      }  
+ 
+      
+  
+
+}
+  .fa-ellipsis-vertical{
+        position: absolute;
+        right: 0;
+        cursor: pointer;
+    }
+
+&:hover{
+        &:hover{
+        .right h1,p{
+           color: #BE6D54;
+        }
+    }
+}
+}
+.Buildings{
+    display: flex;
+    width: 50%;
+    height: 350px;
+    position: relative;
+margin-bottom: 10px;
+background-color: white;
+    .left{
+        width: 100%;
+        height: 100%;
+background-image: url("/assests/Buildings2.avif");
+background-size: cover;
+background-position: center;
+    }
+
+    .right{
+         display: flex;
+        align-items: center;
+        margin-left: 10px;
+        cursor: pointer;
+      h1,p{
+          color: #414141; 
+      }  
+ 
+      
+  
+
+}
+  .fa-ellipsis-vertical{
+        position: absolute;
+        right: 0;
+        cursor: pointer;
+    }
+
+&:hover{
+        &:hover{
+        .right h1,p{
+            color: #BE6D54;
+        }
+    }
+}
+}
