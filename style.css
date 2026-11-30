@@ -105,3 +105,8 @@ gap: 20px;
         align-items: center;
     }
 }
+@media (width < 1030px) {
+    nav ul{
+        display: none;
+    }
+}

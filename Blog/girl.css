@@ -108,6 +108,10 @@ margin-top: 20px;
 margin-bottom: 50px;
 padding-bottom: 20px;
 padding-top: 50px;
+span{
+  margin-left: 20px;
+  font-size: 40px;
+}
 .line{
     margin-left:20px;
     margin-right: 20px;

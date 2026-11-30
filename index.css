@@ -33,7 +33,6 @@
     }
 a{
     margin-left: 50px;
-    margin-top: 100px;
     transition: 0.6s;
     &:hover{
 color: #BE6D54;
@@ -90,11 +89,13 @@ p{
     width: 100%;
     height: 550px;
     background-color: #E9E6DF;
+display: flex;
+flex-direction: column;
+align-items: center;
 }
 .Media .videos{
  width: 800px;
  border: 1px  solid black; 
-margin-left: 500px;
 position: relative;
 top: 20px;
 &:hover{
@@ -131,15 +132,7 @@ span{
     cursor: pointer;
     display: none;
 }
-.fa-angle-left{
-     position: absolute;
-    top: 200px;
-    left: 0;
-    font-size: 40px;
-    color: white;
-    cursor: pointer;
-    display: none;
-}
+
 video{
 
     width: 100%;
@@ -157,7 +150,7 @@ video{
     width: 600px;
     font-size: 20px;
 }
-.fa-bars{
+ .Media .fa-bars{
     width: 100%;
     height: 20px;
     text-align: center;
@@ -172,8 +165,7 @@ video{
 .Media .text{
     display: flex;
     gap: 30px;
-    margin-left: 500px;
-
+   
  
     h3{
         color: #BE6D54;
@@ -198,11 +190,14 @@ color: #BE6D54;
 
 
 .Posts{
-   margin-top: 100px;
+    margin-top: 20px;
    height: 600px;
-
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
 a{
-    margin-left: 870px;
+
 transition: 1s;
 font-size: 20px;
     &:hover{
@@ -214,7 +209,6 @@ color: #BE6D54;
 }
 .Posts h3{
     font-size: 50px;
-    margin-left: 500px;
     color: #BE6D54;
 }
 
@@ -224,7 +218,6 @@ color: #BE6D54;
 
     span{
         width: 350px;
-        margin-left: 150px;
         margin-top: 10px;
     }
 
@@ -297,5 +290,538 @@ margin-left: 20px;
       object-fit: cover;
       
     }
+
+}
+
+
+nav .fa-bars{
+    display: none;
+    margin-right: 30px;
+}
+@media (width < 500px) {
+    nav ul{
+        display: none;
+    }
+    nav .fa-bars{
+    display: unset;
+}
+
+main .Katherine {
+    display: grid;
+    grid-template-columns: minmax(0, 400px);
+    grid-template-areas:
+        "title"
+        "image"
+        "institution"
+        "description"
+        "link";
+    height: auto;
+    justify-content: center;
+    justify-items: center;
+    gap: 20px;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+main .Katherine .text {
+    display: contents;
+}
+
+main .Katherine h2 {
+    text-align: center;
+}
+
+main .Katherine img {
+    grid-area: image;
+    width: min(300px, 100%);
+    height: 300px;
+    margin: 0;
+    position: static;
+}
+
+main .Katherine p:first-of-type {
+    grid-area: institution;
+}
+
+main .Katherine p:last-of-type {
+    grid-area: description;
+}
+
+main .Katherine p {
+    width: min(400px, 100%);
+    margin: 0;
+    text-align: center;
+}
+
+main .Katherine a {
+    grid-area: link;
+    margin: 0;
+    text-align: center;
+}
+
+main .Photos {
+    height: auto;
+    flex-direction: column;
+}
+
+main .Photos img {
+    width: 100%;
+    height: 300px;
+    flex: none;
+}
+
+main .Buy {
+    height: auto;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+main .Buy > .buy-text {
+    width: min(400px, 100%);
+    align-items: center;
+}
+
+main .Buy h2 {
+    margin: 0;
+    font-size: clamp(48px, 12vw, 64px);
+}
+
+main .Buy p {
+    margin: 0;
+}
+
+main .Buy > a img {
+    display: block;
+    width: min(280px, 100%);
+    height: auto;
+    margin: 0 auto;
+}
+
+main .Media {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+main .Media .text {
+    width: min(400px, 100%);
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    text-align: center;
+}
+
+main .Media .text h3 {
+    margin: 0;
+    font-size: clamp(42px, 12vw, 60px);
+}
+
+main .Media .text p {
+    width: 100%;
+    margin: 0;
+}
+
+main .Media .text a {
+    position: static;
+    width: auto;
+}
+
+main .Media .videos {
+    width: 100%;
+    margin: 0;
+    top: auto;
+}
+
+main .Media .fa-bars {
+    top: 100%;
+}
+
+main .Posts {
+    height: auto;
+    margin-top: 40px;
+    padding: 0 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+}
+
+main .Posts .text {
+    width: min(400px, 100%);
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+main .Posts h3 {
+    margin: 0;
+}
+
+main .Posts .text span {
+    width: 100%;
+    margin: 0;
+}
+
+main .Posts > a {
+    margin: 0;
+}
+
+main .Posts .all-cards {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 0;
+}
+
+main .Posts .all-cards article {
+    width: min(350px, 100%);
+    text-align: center;
+}
+
+main .Posts .all-cards article img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+main .Posts .all-cards article p {
+    width: 100%;
+    margin: 16px 0;
+}
+
+main .Posts .all-cards .line {
+    margin: 0;
+}
+
+main .Posts .all-cards .fa-message,
+main .Posts .all-cards .fa-heart {
+    margin: 10px 8px 0;
+}
+
+main .Posts .all-cards .fa-heart {
+    right: auto;
+}
+
+main .Background {
+    width: 100%;
+}
+
+main .Background img {
+    display: block;
+    width: 100%;
+    height: clamp(180px, 65vw, 300px);
+    object-fit: cover;
+}
+
+footer .top-footer {
+    height: auto;
+    min-height: 150px;
+    padding: 24px 20px;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+
+footer .top-footer ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+footer .top-footer .icons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 0;
+}
+
+footer .bottom-footer {
+    min-height: 75px;
+    height: auto;
+    padding: 18px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+footer .bottom-footer p {
+    margin: 0;
+}
+
+.login{
+    a{
+        display: none;
+    }
+}
+.Media .videos {
+    span {
+   display: none;
+    }
+}
+
+}
+@media(width < 1140px){
+       nav ul{
+        display: none;
+    }
+    nav .fa-bars{
+    display: unset;
+}
+
+main .Katherine {
+    display: grid;
+    grid-template-columns: minmax(0, 400px);
+    grid-template-areas:
+        "title"
+        "image"
+        "institution"
+        "description"
+        "link";
+    height: auto;
+    justify-content: center;
+    justify-items: center;
+    gap: 20px;
+    text-align: center;
+}
+
+main .Katherine .text {
+    display: contents;
+}
+main .Katherine .text a{
+    margin: 0;
+}
+
+main .Katherine h2 {
+    grid-area: title;
+   right: 0 !important;
+   top: 40px;
+    text-align: center;
+}
+
+main .Katherine img {
+    grid-area: image;
+    width: min(300px, 100%);
+    height: 300px;
+    margin: 0;
+    position: static;
+}
+
+main .Katherine p {
+    width: min(400px, 100%);
+    margin: 0;
+    text-align: center;
+}
+
+main .Photos img {
+    width: 100%;
+    height: 300px;
+    flex: none;
+}
+
+main .Buy > .buy-text {
+    width: min(400px, 100%);
+    align-items: center;
+}
+
+main .Buy h2 {
+    margin: 0;
+    font-size: clamp(48px, 12vw, 64px);
+}
+
+main .Buy p {
+    margin: 0;
+}
+
+main .Buy > a img {
+    display: block;
+    width: min(280px, 100%);
+    height: auto;
+    margin: 0 auto;
+}
+
+main .Media {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 20px;
+    box-sizing: border-box;
+}
+
+main .Media .text {
+    width: min(400px, 100%);
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
+    text-align: center;
+}
+
+main .Media .text h3 {
+    margin: 0;
+    font-size: clamp(42px, 12vw, 60px);
+}
+
+main .Media .text p {
+    width: 100%;
+    margin: 0;
+}
+
+main .Media .text a {
+    position: static;
+    width: auto;
+}
+
+main .Media .videos {
+    width: 100%;
+    margin: 0;
+    top: auto;
+}
+
+main .Media .fa-bars {
+    top: 100%;
+}
+
+main .Posts {
+    height: auto;
+    margin-top: 40px;
+    padding: 0 20px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+    text-align: center;
+}
+
+main .Posts .text {
+    width: min(400px, 100%);
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+main .Posts h3 {
+    margin: 0;
+}
+
+main .Posts .text span {
+    width: 100%;
+    margin: 0;
+}
+
+main .Posts > a {
+    margin: 0;
+}
+
+main .Posts .all-cards {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 0;
+}
+
+main .Posts .all-cards article {
+    width: min(350px, 100%);
+    text-align: center;
+}
+
+main .Posts .all-cards article img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+main .Posts .all-cards article p {
+    width: 100%;
+    margin: 16px 0;
+}
+
+main .Posts .all-cards .line {
+    margin: 0;
+}
+
+main .Posts .all-cards .fa-message,
+main .Posts .all-cards .fa-heart {
+    margin: 10px 8px 0;
+}
+
+main .Posts .all-cards .fa-heart {
+    right: auto;
+}
+
+main .Background {
+    width: 100%;
+}
+
+main .Background img {
+    display: block;
+    width: 100%;
+    height: clamp(180px, 65vw, 300px);
+    object-fit: cover;
+}
+
+footer .top-footer {
+    height: auto;
+    min-height: 150px;
+    padding: 24px 20px;
+    box-sizing: border-box;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+
+footer .top-footer ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+footer .top-footer .icons {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 0;
+}
+
+footer .bottom-footer {
+    min-height: 75px;
+    height: auto;
+    padding: 18px 20px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+footer .bottom-footer p {
+    margin: 0;
+}
+
+.login{
+    a{
+        display: none;
+    }
+}
+.Media .videos {
+    span {
+   display: none;
+    }
+}
 
 }

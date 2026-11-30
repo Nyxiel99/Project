@@ -1,15 +1,9 @@
-main{
-    height: 100vh;
-    
-}
-body{
-    overflow-x: hidden;
-}
 .publications{
     width: 100%;
     background-color:#0B322B;
     height: 130px;
-    padding: 25px 500px;
+    text-align: center;
+    padding-top: 30px;
 
     h1{
         font-size: 60px;
@@ -47,6 +41,7 @@ select{
     text-align: center;
     gap: 240px;
    margin-top: 200px;
+   flex-wrap: wrap;
 }
 .Books div{
     width: 300px;
@@ -90,4 +85,12 @@ select{
         height: 400px;
 
     }
+}
+@media(width < 1020px){
+    .Books{
+        gap:200px
+    }
+}
+@media(width < 1030px){
+ 
 }
