@@ -15,21 +15,39 @@
     <link rel="stylesheet" href="girl.css" />
   </head>
   <body>
-    <header>
+      <header>
       <nav>
-        <h1>Katherine H.Gilbert PhD</h1>
+        <a  id="Katherine" href="#Katherine"><h1>Katherine H.Gilbert PhD</h1></a> 
         <ul>
           <li><a href="/index.html">Home</a></li>
           <li><a href="About/about.html">About</a></li>
           <li><a href="/Publications/publications.html">Publications</a></li>
           <li><a href="/Media/media.html">Media</a></li>
-          <li><a href="/Blog/blog.html">Blog</a></li>
+          <li><a href="Blog/blog.html">Blog</a></li>
           <li><a href="">Events</a></li>
           <li><a href="">Articles</a></li>
           <li><a href="">Contact</a></li>
           <li><a href="">More</a></li>
+         
         </ul>
+        <i  onclick="mobile.classList.add('show')" class="fa-solid fa-bars"></i>
+        
       </nav>
+     
+    <ul id="mobile" class="mobile">
+            
+          <a href=""> <i class="fa-solid fa-circle-user"></i>Login</a>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="About/about.html">About</a></li>
+          <li><a href="/Publications/publications.html">Publications</a></li>
+          <li><a href="/Media/media.html">Media</a></li>
+          <li><a href="Blog/blog.html">Blog</a></li>
+          <li><a id="Katherine" href="">Events</a></li>
+          <li><a href="">Articles</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">More</a></li>
+         <i onclick="mobile.classList.remove('show')" class=" fa-solid fa-x"></i>
+        </ul>  
       <div class="nav-line"></div>
       <div class="nav-bottom">
         <p>Department of History Greenhill University, CA</p>
@@ -38,6 +56,7 @@
         <a href=""> <i class="fa-solid fa-circle-user"></i>Login</a>
         <i class="fa-solid fa-bag-shopping"></i>
       </div>
+      
     </header>
     <main>
       <section class="main">
@@ -49,11 +68,12 @@
           </ul>
           <i class="fa-brands fa-sistrix"></i>
         </section>
-        <div class="head">
+
+        <section class="head">
           <i class="fa-regular fa-circle-user"></i>
           <span>Admin</span>
           <span> Jul 23, 2022 1 min read</span>
-        </div>
+        </section>
 
         <div class="mid">
           <h1>Now You Can Blog From <br />Everywhere</h1>
@@ -64,11 +84,11 @@
             your Wix Blog.
           </p>
         </div>
-        <div class="img">
+        <section class="img">
           <img src="/assests/Girl3.avif" alt="" />
-        </div>
-        <div class="bottom">
-          <div class="text">
+        </section>
+        <section class="bottom">
+          <section class="text">
             <h2>Blogging From The Dashboard</h2>
             <p>
               On the dashboard, you have everything you need to manage your blog
@@ -76,16 +96,16 @@
               SEO and more. <strong>Click Create New Post</strong> to get
               started writing, adding images and formatting your post.
             </p>
-          </div>
-          <div class="text2">
+          </section>
+          <section class="text2">
             <h2>Blogging from the mobile app</h2>
             <p>
               Write posts, reply to comments, and manage your blog all on the
               go. Download the Wix <strong> Owner App </strong>from the
               dashboard to get started.
             </p>
-          </div>
-          <div class="text3">
+          </section>
+          <section class="text3">
             <h2>Blogging from your published site</h2>
             <p>
               Did you know that you can blog right from your published website?
@@ -94,17 +114,17 @@
               posts, manage comments, pin posts and more. Just click on the 3
               dot icon ( ⠇) to see all the things you can do.
             </p>
-          </div>
-        </div>
+          </section>
+        </section>
 
-        <div class="buttons">
+        <section class="buttons">
           <button><a href=""></a> More Blogging</button>
           <button><a href=""></a>Dashboard</button>
           <button><a href=""></a>Mobile Blog App</button>
           <button><a href=""></a>Comments</button>
           <button><a href=""></a>Blogging on the Go</button>
         
-        </div>
+        </section>
         <a href="/Blog/content.html">Content Creation</a>
         <div class="line"></div>
         <div class="logos">
@@ -114,11 +134,12 @@
          <a href=""> <i class="fa-solid fa-link"></i></a>
         </div>
         <div class="line"></div>
-        <div class="views">
+        <section class="views">
           <span>0 views</span>
           <span>0 comments</span>
           <div class="line"></div>
-        </div>
+        </section>
+        
         <section class="Recent">
           <img src="/assests/Buildings.avif" alt="" />
           <p>Design a Beautiful Blog</p>
@@ -157,5 +178,12 @@
         <p>© 2035 by Katherine H. Gilbert PhD. Powered and secured by Wix</p>
       </div>
     </footer>
+        <script>
+ window.addEventListener("resize", function() {
+        if (window.innerWidth >= 1140) {
+            document.getElementById("mobile").classList.remove("show");
+        }
+    });
+</script>
   </body>
 </html>

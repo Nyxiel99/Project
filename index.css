@@ -1,12 +1,24 @@
 .Katherine{
 
     width: 100%;
-    height: 450px;
+    height: 500px;
     background-color: #0B322B;
     color: white;
     display: flex;
     gap: 20px;
+
+    .top{
+        width: 100%;
+        background-color: #E9E6DF;
+        display: block;
+    }
 }
+main >.top{
+    width: 100%;
+    background-color: #E9E6DF;
+    height: 50px;
+}
+
 .Katherine h2{
     color:#BE6D54;
 }
@@ -16,6 +28,7 @@
     margin-left:500px;
     position: relative;
     top: -70px;
+    z-index: 2;
 }
 .Katherine a{
     color: white;
@@ -29,6 +42,7 @@
         position: relative;
         right: 70px;
         font-size: 50px;
+        z-index: 2;
 
     }
 a{
@@ -95,13 +109,13 @@ align-items: center;
 }
 .Media .videos{
  width: 800px;
- border: 1px  solid black; 
 position: relative;
 top: 20px;
 &:hover{
 .fa-angle-right{
     display: unset;
 }
+
 
 
 }
@@ -297,6 +311,7 @@ margin-left: 20px;
 nav .fa-bars{
     display: none;
     margin-right: 30px;
+    cursor: pointer;
 }
 @media (width < 500px) {
     nav ul{
@@ -573,8 +588,8 @@ footer .bottom-footer p {
 }
 
 }
-@media(width < 1140px){
-       nav ul{
+@media (width < 1140px) {
+    nav ul{
         display: none;
     }
     nav .fa-bars{
@@ -594,20 +609,15 @@ main .Katherine {
     justify-content: center;
     justify-items: center;
     gap: 20px;
+    padding: 30px 20px;
     text-align: center;
 }
 
 main .Katherine .text {
     display: contents;
 }
-main .Katherine .text a{
-    margin: 0;
-}
 
 main .Katherine h2 {
-    grid-area: title;
-   right: 0 !important;
-   top: 40px;
     text-align: center;
 }
 
@@ -619,16 +629,44 @@ main .Katherine img {
     position: static;
 }
 
+main .Katherine p:first-of-type {
+    grid-area: institution;
+}
+
+main .Katherine p:last-of-type {
+    grid-area: description;
+}
+
 main .Katherine p {
     width: min(400px, 100%);
     margin: 0;
     text-align: center;
 }
 
+main .Katherine a {
+    grid-area: link;
+    margin: 0;
+    text-align: center;
+}
+
+main .Photos {
+    height: auto;
+    flex-direction: column;
+}
+
 main .Photos img {
     width: 100%;
     height: 300px;
     flex: none;
+}
+
+main .Buy {
+    height: auto;
+    flex-direction: column-reverse;
+    align-items: center;
+    gap: 30px;
+    padding: 40px 20px;
+    text-align: center;
 }
 
 main .Buy > .buy-text {

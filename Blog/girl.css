@@ -2,7 +2,6 @@ main {
   display: flex;
   flex-direction: column;
   gap: 20px;
-  justify-content: center;
   align-items: center;
   background-color: #e9e6df;
 }
@@ -66,9 +65,7 @@ p {
         font-size: 18px;
     }
 }
-.views{
 
-}
 .buttons{
     button{
         border: 1px solid gray;

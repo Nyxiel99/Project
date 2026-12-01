@@ -14,26 +14,41 @@
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="index.css" />
   </head>
-  <body>
+  <body> 
+    
     <header>
       <nav>
-        <h1>Katherine H.Gilbert PhD</h1>
+        <a   href="#Katherine"><h1>Katherine H.Gilbert PhD</h1></a> 
         <ul>
           <li><a href="/index.html">Home</a></li>
           <li><a href="About/about.html">About</a></li>
           <li><a href="/Publications/publications.html">Publications</a></li>
           <li><a href="/Media/media.html">Media</a></li>
-          <li><a href="Blog/blog.html">Blog</a></li>
-          <li><a href="">Events</a></li>
+          <li><a href="/Blog/blog.html">Blog</a></li>
+          <li><a href="/events/events.html">Events</a></li>
           <li><a href="">Articles</a></li>
           <li><a href="">Contact</a></li>
           <li><a href="">More</a></li>
          
         </ul>
-        <i class="fa-solid fa-bars"></i>
+        <i  onclick="mobile.classList.add('show')" class="fa-solid fa-bars"></i>
         
       </nav>
-       
+     
+    <ul id="mobile" class="mobile">
+            
+          <a href=""> <i class="fa-solid fa-circle-user"></i>Login</a>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="About/about.html">About</a></li>
+          <li><a href="/Publications/publications.html">Publications</a></li>
+          <li><a href="/Media/media.html">Media</a></li>
+          <li><a href="Blog/blog.html">Blog</a></li>
+          <li><a href="/events/events.html">Events</a></li>
+          <li><a href="">Articles</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">More</a></li>
+         <i onclick="mobile.classList.remove('show')" class=" fa-solid fa-x"></i>
+        </ul>  
       <div class="nav-line"></div>
       <div class="nav-bottom">
         <p>Department of History Greenhill University, CA</p>
@@ -42,10 +57,15 @@
         <a href=""> <i class="fa-solid fa-circle-user"></i>Login</a>
         <i class="fa-solid fa-bag-shopping"></i>
       </div>
+      
     </header>
 
     <main>
-      <section class="Katherine">
+      <section class="top">
+        <a id="Katherine" href=""></a>
+      </section>
+      <section  class="Katherine">
+        
         <img src="/assests/Katherine.avif" alt="Katherine" />
         <div class="text">
           <h2>Katherine H.<br />Gilbert PhD</h2>
@@ -64,7 +84,7 @@
         <img src="/assests/coins.avif" alt="The Antic Coins" />
       </section>
       <section class="Buy">
-        <a href=""> <img src="/assests/The Book.webp" alt="The Book" /> </a>
+        <a href="/Publications/publications.html"> <img src="/assests/The Book.webp" alt="The Book" /> </a>
         <div class="buy-text">
           <h2>Publications</h2>
           <p>
@@ -72,7 +92,7 @@
             cultures, history, and community narratives. Discover insights that
             bridge academic research with compelling storytelling
           </p>
-          <strong> <a href="">Buy Publications</a> </strong>
+          <strong> <a href="/Publications/publications.html">Buy Publications</a> </strong>
         </div>
       </section>
       <section class="Media">
@@ -86,7 +106,7 @@
             my recent media appearances and discussion panels on indigenous
             history and research.
           </p>
-          <a href="">View All</a>
+          <a href="/Media/media.html">View All</a>
         </div>
         <div class="videos">
           <span id="videoTitle" class="Hosting">
@@ -113,7 +133,7 @@
             into current topics.
           </span>
         </div>
-        <a href="">Read All</a>
+        <a href="/Blog/blog.html">Read All</a>
         <div class="all-cards">
           <article class="Girl">
             <img src="/assests/Girl.avif" alt="" />
@@ -178,6 +198,12 @@
             mediaTitle.style.display = "none";
         }
         this.style.display = "none";
+    });
+
+    window.addEventListener("resize", function() {
+        if (window.innerWidth >= 1140) {
+            document.getElementById("mobile").classList.remove("show");
+        }
     });
 </script>
   </body>

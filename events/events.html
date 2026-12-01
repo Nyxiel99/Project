@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="events.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#Katherine"><h1>Katherine H.Gilbert PhD</h1></a>
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="About/about.html">About</a></li>
+          <li><a href="/Publications/publications.html">Publications</a></li>
+          <li><a href="/Media/media.html">Media</a></li>
+          <li><a href="Blog/blog.html">Blog</a></li>
+          <li><a href="/events/events.html">Events</a></li>
+          <li><a href="">Articles</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">More</a></li>
+        </ul>
+        <i onclick="mobile.classList.add('show')" class="fa-solid fa-bars"></i>
+      </nav>
+
+      <ul id="mobile" class="mobile">
+        <a href=""> <i class="fa-solid fa-circle-user"></i>Login</a>
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="About/about.html">About</a></li>
+        <li><a href="/Publications/publications.html">Publications</a></li>
+        <li><a href="/Media/media.html">Media</a></li>
+        <li><a href="Blog/blog.html">Blog</a></li>
+        <li><a href="/events/events.html">Events</a></li>
+        <li><a href="">Articles</a></li>
+        <li><a href="">Contact</a></li>
+        <li><a href="">More</a></li>
+        <i onclick="mobile.classList.remove('show')" class="fa-solid fa-x"></i>
+      </ul>
+      <div class="nav-line"></div>
+      <div class="nav-bottom">
+        <p>Department of History Greenhill University, CA</p>
+      </div>
+      <div class="login">
+        <a href=""> <i class="fa-solid fa-circle-user"></i>Login</a>
+        <i class="fa-solid fa-bag-shopping"></i>
+      </div>
+    </header>
+    <main>
+    <section class="event">
+        <h1>Events.</h1>
+    </section>
+    <div class="img">
+        <img src="https://static.wixstatic.com/media/c22c23_2feb250b087a4652aa410129a93664cc~mv2_d_3415_2125_s_2.jpeg/v1/crop/x_1551,y_0,w_1665,h_2125/fill/w_351,h_450,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/AdobeStock_3873414.jpeg" alt="">
+    </div>
+    <section class="Conference">
+<span>Fri, Apr 06</span>
+        <p>Conference:Ancient Europe</p>
+        <i class="fa-solid fa-angle-down"></i>
+        <button>Register Now</button>
+    </section>
+    <section class="Lecture">
+        <span>Sun, May 20</span>
+        <p>Open Lecture at Greenhill</p>
+        <i class="fa-solid fa-angle-down"></i>
+        <button>Register Now</button>
+    </section>
+    <section class="Museum">
+<span>Sat,Jul 14</span>
+<p>Tour:Night at the Museum</p>
+<i class="fa-solid fa-angle-down"></i>
+<button>Register Now</button>
+    </section>
+    </main>
+    <footer>
+      <div class="top-footer">
+        <ul>
+          <li><a href="">Store Policy</a></li>
+          <li><a href="">Shipping & Returns</a></li>
+          <li><a href="">FAQ</a></li>
+        </ul>
+
+        <div class="icons">
+          <a href=""> <i class="fa-brands fa-facebook-f"></i> </a>
+          <a href=""> <i class="fa-brands fa-linkedin-in"></i> </a>
+          <a href=""> <i class="fa-brands fa-twitter"></i> </a>
+          <a href=""> <i class="fa-brands fa-youtube"></i> </a>
+        </div>
+      </div>
+
+      <div class="bottom-footer">
+        <p>© 2035 by Katherine H. Gilbert PhD. Powered and secured by Wix</p>
+      </div>
+    </footer>
+    <script>
+      window.addEventListener("resize", function () {
+        if (window.innerWidth >= 1140) {
+          document.getElementById("mobile").classList.remove("show");
+        }
+      });
+    </script>
+  </body>
+</html>
