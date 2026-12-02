@@ -1,0 +1,89 @@
+main{
+    height: 100vh;
+    background-color: #F5F3EE;
+}
+.Location{
+    width: 100%;
+    height: 200px;
+    background-color:#0B322B;
+    color: #BE6D54;
+    display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+cursor: pointer;
+}
+.Location p:nth-child(1){
+    margin-top: 20px;
+    font-size: 30px;
+}
+.Location p:nth-child(2){
+    color: white;
+}
+.Location button{
+    width: 150px;
+    height: 40px;
+    margin-top: 20px;
+    background-color: #BE6D54;
+    border: none;
+    color: white;
+}
+.main{
+    display: flex;
+    flex-direction: column;
+align-items: center;
+gap: 40px;
+button{
+    width: 150px;
+    height: 40px;
+    margin-right: 680px;
+    background-color: #BE6D54;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+a{
+    width: 150px;
+    margin-right: 680px;
+}
+.texts{
+    margin-top: 60px;
+    margin-right: 190px;
+      h3{
+        margin-bottom: 20px;
+        font-size: 40px;
+        font-weight: 300;
+    }
+    p{
+        margin-left: 5px;
+        font-size: 20px;
+    }
+}
+.texts2{
+    margin-bottom: 0;
+    p{
+        width: 700px;
+        font-size: 20px;
+        margin-right: 130px;
+    }
+    h3{
+        margin-bottom: 20px;
+        font-size: 40px;
+        font-weight: 300;
+    }
+    a{
+        width: 100%;
+    
+    }
+}
+.map{
+    width: 900px;
+    height:350px;
+    border: none;
+
+    iframe{
+        width: 100%;
+        height: 100%;
+    }
+}
+}

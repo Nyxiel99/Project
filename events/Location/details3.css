@@ -1,0 +1,67 @@
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+background-color: #F5F3EE;
+    min-height: 75vh;
+    position: relative;
+}
+form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+ 
+margin-right: 500px;
+}
+
+form h2{
+    grid-column: span 2;
+    font-weight: 300;
+    font-size: 40px;
+    color: #0B322B;
+}
+form .name{
+    width: 230px;
+}
+input {
+display: block;
+  width: 100%;
+  height: 40px;
+  background-color: #F5F3EE;
+ border: 1px solid #0B322B;
+}
+
+.email {
+  grid-column:span 2;
+}
+.btn{
+    width: 500px;
+    margin-right: 500px;
+}
+button {
+    margin-top: 10px;
+  height: 45px;
+  background-color: #b5654d;
+  color: white;
+  border: none;
+  width: 100%;
+  cursor: pointer;
+  
+}
+.infoBox{
+    position: absolute;
+    top: 250px;
+    right: 700px;
+    border: 1px solid #C8BFA6;
+    width: 350px;
+    height: 120px;
+    padding-top: 20px;
+    padding-inline: 20px;
+}
+
+.infoBox p:nth-child(1){
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
