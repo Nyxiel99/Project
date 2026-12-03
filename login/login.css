@@ -1,0 +1,62 @@
+main{
+    height: 75vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    background-color:#E9E6DF;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-inline: 40px;
+    gap: 20px;
+    height: 50%;
+    width: 30%;
+
+    h1{
+        font-weight: 300;
+        text-align: center;
+    }
+    input{
+        width: 100%;
+        background-color: #E9E6DF;
+    }
+    .with{
+        text-align: center;
+    }
+    button{
+        border: none;
+        background-color: #BE6D54;
+        color: white;
+        height: 30px;
+    }
+    input{
+        margin-top: 10px;
+        border: none;
+       
+        border-bottom: 1px solid black;
+    }
+    p{
+        text-align: center;
+    }
+}
+section{
+    img{
+        width: 500px;
+        border-radius: 10px;
+    }
+}
+.fa-facebook{
+    color: blue;
+}
+.fa-instagram{
+    color: #EE396A;
+}
+.fa-square-envelope{
+    color: green;
+}
+.fa-google{
+    color: red;
+}

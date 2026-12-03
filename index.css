@@ -310,7 +310,6 @@ margin-left: 20px;
 
 nav .fa-bars{
     display: none;
-    margin-right: 30px;
     cursor: pointer;
 }
 @media (width < 500px) {
