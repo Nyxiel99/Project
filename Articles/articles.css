@@ -31,7 +31,6 @@ main{
         margin-left: 100px ;
         padding-top: 20px;
         background-color: white;
-        height: 90%;
 
          .files{
             padding: 0 20px 20px;
@@ -63,12 +62,15 @@ main{
 
         .main{
             display: grid;
-            grid-template-columns: repeat(7, 1fr);
+            grid-template-columns: 30px 2fr repeat(4, 1fr) 30px;
             align-items: center;
             padding: 0 10px;
-            overflow-x: auto;
+           
 
-            .item-name,
+            .item-name{
+                display: contents;
+            }
+
             ul{
                 display: contents;
             }
@@ -119,78 +121,79 @@ main{
                 border-bottom: 1px solid #D5D5D5;
             }
 
-            .item-name input,
-            .Art .checkbox input,
+            .item-name input{
+                width: 14px;
+                height: 14px;
+            }
+
+            .Art .checkbox input{
+                width: 14px;
+                height: 14px;
+            }
+
             .Academic .checkbox input{
                 width: 14px;
                 height: 14px;
             }
 
-            .Art,
-            .Academic{
+            .Art{
                 display: grid;
                 grid-column: 1 / -1;
-                grid-template-columns: repeat(7, 1fr);
+                grid-template-columns: 30px 2fr repeat(4, 1fr) 30px;
                 align-items: center;
                 height: 98px;
                 border-bottom: 1px solid #D5D5D5;
                 font-size: 14px;
+            }
 
-                .folder{
-                    display: grid;
-                    grid-template-columns: 36px 1fr;
-                    align-items: center;
+            .Academic{
+                display: grid;
+                grid-column: 1 / -1;
+                grid-template-columns: 30px 2fr repeat(4, 1fr) 30px;
+                align-items: center;
+                height: 98px;
+                border-bottom: 1px solid #D5D5D5;
+                font-size: 14px;
+               
+            }
 
-                    i{
-                        grid-column: 1;
-                        grid-row: 1 / span 2;
-                        color: #BE6D54;
-                        font-size: 30px;
-                    }
+            .folder{
+                display: grid;
+                grid-template-columns: 36px 1fr;
+                align-items: center;
 
-                    p:nth-child(2){
-                        grid-column: 2;
-                        grid-row: 1;
-                    }
-
-                    p:nth-child(3){
-                        grid-column: 2;
-                        grid-row: 2;
-                        margin-top: 4px;
-                        font-size: 13px;
-                    }
+                i{
+                    grid-column: 1;
+                    grid-row: 1 / span 2;
+                    color: #BE6D54;
+                    font-size: 30px;
                 }
+
+                p:nth-child(2){
+                    grid-column: 2;
+                    grid-row: 1;
+                }
+
+                p:nth-child(3){
+                    grid-column: 2;
+                    grid-row: 2;
+                    margin-top: 4px;
+                    font-size: 13px;
+                }
+            }
+
+            .star{
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                color: #BE6D54;
+            }
+
+            .member i{
+                font-size: 24px;
+            }
 
             
-
-                .star{
-                    display: flex;
-                    align-items: center;
-                    gap: 10px;
-                    color: #BE6D54;
-                }
-
-                .member i{
-
-                    font-size: 24px;
-                }
-            }
-        }
-    }
-}
-
-@media(width < 760px){
-    main{
-        .Articles{
-            padding-right: 0;
-        }
-
-        > .main{
-            width: 96%;
-
-            > .files .head .search{
-                width: 60%;
-            }
         }
     }
 }
