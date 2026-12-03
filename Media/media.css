@@ -267,3 +267,161 @@ p{
      nav .fa-bars{
         display: none;
      }
+     @media (max-width: 700px) {
+    main {
+        height: auto;
+    }
+
+    .Media {
+        height: auto;
+        min-height: 140px;
+        padding: 24px 20px;
+        box-sizing: border-box;
+    }
+
+    .Media h1 {
+        width: auto;
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .videos {
+        height: auto;
+        min-height: 0;
+        padding: 24px 16px 40px;
+        box-sizing: border-box;
+    }
+
+    .videos .mainvideo {
+        width: 100%;
+        max-width: 800px;
+    }
+
+    .videos .mainvideo video {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .videos .mainvideo .playbutton {
+        top: 50%;
+        right: auto;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .videos .bottomvideos {
+        display: none;
+    }
+
+    footer .top-footer {
+        height: auto;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        padding: 24px 20px;
+        box-sizing: border-box;
+    }
+
+    footer .top-footer ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+        margin: 0;
+        text-align: center;
+    }
+
+    footer .top-footer .icons {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin: 0;
+    }
+
+    footer .bottom-footer {
+        height: auto;
+        min-height: 75px;
+        padding: 18px 20px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
+     @media (max-width: 900px) {
+    main {
+        height: auto;
+    }
+
+    .Media {
+        height: auto;
+        min-height: 140px;
+        padding: 24px 20px;
+        box-sizing: border-box;
+    }
+
+    .Media h1 {
+        width: auto;
+        font-size: 40px;
+        text-align: center;
+    }
+
+    .videos {
+        height: auto;
+        min-height: 0;
+        padding: 24px 16px 40px;
+        box-sizing: border-box;
+    }
+
+    .videos .mainvideo {
+        width: 100%;
+        max-width: 800px;
+    }
+
+    .videos .mainvideo video {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    .videos .mainvideo .playbutton {
+        top: 50%;
+        right: auto;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+
+    .videos .bottomvideos {
+        display: none;
+    }
+
+    footer .top-footer {
+        height: auto;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        padding: 24px 20px;
+        box-sizing: border-box;
+    }
+
+    footer .top-footer ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+        margin: 0;
+        text-align: center;
+    }
+
+    footer .top-footer .icons {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin: 0;
+    }
+
+    footer .bottom-footer {
+        height: auto;
+        min-height: 75px;
+        padding: 18px 20px;
+        text-align: center;
+        box-sizing: border-box;
+    }
+}
