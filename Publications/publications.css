@@ -88,7 +88,7 @@ select{
 }
 @media(width < 1020px){
     .Books{
-        gap:200px
+        gap:20px
     }
 }
 @media(width < 1030px){

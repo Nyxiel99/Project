@@ -137,7 +137,7 @@ footer{
         height: 75px;
         background-color:#E9E6DF;
         display: flex;
-        justify-content: space-between;
+       justify-content: space-between;
         align-items: center;
     ul{
         display: flex;
@@ -179,11 +179,18 @@ nav .fa-bars{
         margin: 0px;
     }
 }
-@media (width < 500px) {
 
-}
 @media (width < 905px){
+    footer .top-footer{
+          display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
         footer .top-footer ul{
-        margin-left: 100px;
+            margin-top: 20px;
+        margin-left: 0px;
+    }
+    footer .top-footer .icons{
+        margin-right: 0;
     }
 }

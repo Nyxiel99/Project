@@ -21,7 +21,7 @@ p {
 }
 .posts {
   display: flex;
-  gap: 300px;
+
   justify-content: space-between;
   margin-top: 10px;
   margin-bottom: 20px;
@@ -123,4 +123,9 @@ textarea{
     padding-left: 20px;
     padding-top: 5px;
 }
+}
+.img{
+  img{
+    width: 100%;
+  }
 }

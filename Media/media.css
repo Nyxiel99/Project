@@ -267,9 +267,9 @@ p{
      nav .fa-bars{
         display: none;
      }
-     @media (max-width: 700px) {
+     @media (width < 700px) {
     main {
-        height: auto;
+        height: 65vh;
     }
 
     .Media {
@@ -346,9 +346,9 @@ p{
         box-sizing: border-box;
     }
 }
-     @media (max-width: 900px) {
+     @media (width < 900px) {
     main {
-        height: auto;
+        height: 65vh;
     }
 
     .Media {
