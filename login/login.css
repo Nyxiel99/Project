@@ -1,9 +1,10 @@
 main{
-    height: 75vh;
+    min-height: 75vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap: 10px;
+    gap: 24px;
+    padding: 48px 24px;
     background-color:#E9E6DF;
 }
 @keyframes Login {
@@ -21,8 +22,9 @@ form{
     justify-content: center;
     padding-inline: 40px;
     gap: 20px;
-    height: 50%;
-    width: 30%;
+    height: auto;
+    width: 40%;
+    max-width: 460px;
     animation: Login 1s;
 
     h1{
@@ -53,9 +55,13 @@ form{
         text-align: center;
     }
 }
-section{
+main > section{
+    width: 40%;
+    max-width: 500px;
+
     img{
-        width: 500px;
+        display: block;
+        width: 100%;
         border-radius: 10px;
         animation: Login 1s;
     }
@@ -71,4 +77,39 @@ section{
 }
 .fa-google{
     color: red;
+}
+
+@media (max-width: 900px) {
+    main{
+        gap: 32px;
+    }
+
+    form,
+    main > section{
+        width: 48%;
+    }
+}
+
+@media (max-width: 700px) {
+    main{
+        flex-direction: column;
+        padding: 40px 24px;
+    }
+
+    form,
+    main > section{
+        width: 100%;
+    }
+}
+
+@media (max-width: 499px) {
+    main{
+        gap: 28px;
+        padding: 32px 16px;
+    }
+
+    form{
+        gap: 16px;
+        padding-inline: 16px;
+    }
 }
