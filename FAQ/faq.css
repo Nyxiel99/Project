@@ -1,0 +1,104 @@
+main {
+    min-height: 100vh;
+    background-color: #F5F3EE;
+}
+
+.FAQ {
+    height: 150px;
+    background-color: #0B322B;
+    color: #BE6D54;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.frequently {
+    max-width: 915px;
+    width: 90%;
+    margin: 0 auto;
+    padding-top: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.frequently p {
+    font-size: 16px;
+}
+
+.frequently p:first-child {
+    font-weight: bold;
+}
+
+.frequently p:nth-child(2) {
+    border-bottom: 1px solid black;
+    width: 280px;
+    padding-bottom: 10px;
+}
+
+.general {
+    max-width: 915px;
+    width: 90%;
+    margin: 35px auto 24px;
+    display: flex;
+    gap: 20px;
+}
+
+.general a {
+    color: #183C35;
+    padding: 0 25px 15px;
+    font-size: 14px;
+}
+
+.general a:first-child {
+    color: #BE6D54;
+    border-bottom: 3px solid #BE6D54;
+}
+
+.main {
+    max-width: 915px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-section{
+    height: 75px;
+    border: 1px solid #183C35;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+}
+.faq-matter{
+    height: 75px;
+    border: 1px solid #183C35;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+}
+.faq-add {
+    height: 75px;
+    border: 1px solid #183C35;
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+}
+
+.main p {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.main i {
+    font-size: 14px;
+    color: #183C35;
+}

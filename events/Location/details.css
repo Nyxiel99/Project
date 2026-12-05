@@ -1,68 +1,126 @@
-main{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-background-color: #F5F3EE;
-    min-height: 75vh;
-    position: relative;
+main {
+  display: grid;
+  grid-template-columns: minmax(0, 512px) minmax(260px, 300px);
+  grid-template-areas: "form info";
+  align-content: center;
+  align-items: start;
+  justify-content: center;
+  gap: 32px;
+  min-height: 75vh;
+  padding: 48px 24px;
+  background-color: #F5F3EE;
 }
 
 form {
+  grid-area: form;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 30px;
- 
-margin-right: 500px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas:
+    "title title"
+    "name lastname"
+    "email email";
+  justify-self: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 512px;
+  box-sizing: border-box;
+  margin: 0;
 }
 
-form h2{
-    grid-column: span 2;
-    font-weight: 300;
-    font-size: 40px;
-    color: #0B322B;
+form h2 {
+  grid-area: title;
+  margin-bottom: 12px;
+  color: #0B322B;
+  font-size: 34px;
+  font-weight: 300;
 }
-form .name{
-    width: 230px;
+
+form .name,
+form .lastname,
+form .email {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
-input {
-display: block;
+
+form .name {
+  grid-area: name;
+}
+
+form .lastname {
+  grid-area: lastname;
+}
+
+form .email {
+  grid-area: email;
+}
+
+form input {
+  display: block;
   width: 100%;
-  height: 40px;
+  height: 42px;
+  padding: 8px;
+  border: 1px solid #0B322B;
   background-color: #F5F3EE;
- border: 1px solid #0B322B;
 }
 
-.email {
-  grid-column:span 2;
-}
-.btn{
-    width: 500px;
-    margin-right: 500px;
-}
-button {
-    margin-top: 10px;
-  height: 45px;
-  background-color: #b5654d;
-  color: white;
-  border: none;
+.infoBox {
+  grid-area: info;
+  position: static;
   width: 100%;
+  max-width: 300px;
+  justify-self: center;
+  min-height: 120px;
+  padding: 22px;
+  border: 1px solid #C8BFA6;
+  box-sizing: border-box;
+}
+
+.infoBox p:first-child {
+  margin-bottom: 8px;
+  font-size: 21px;
+}
+
+form button {
+  width: 100%;
+  min-height: 55px;
+  margin-top: 18px;
+  border: none;
+  background-color: #BE6D54;
+  color: white;
   cursor: pointer;
-  
-}
-.infoBox{
-    position: absolute;
-    top: 250px;
-    right: 700px;
-    border: 1px solid #C8BFA6;
-    width: 350px;
-    height: 120px;
-    padding-top: 20px;
-    padding-inline: 20px;
 }
 
-.infoBox p:nth-child(1){
-    margin-bottom: 10px;
-    font-size: 25px;
+@media (max-width: 900px) {
+  main {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "info"
+      "form";
+    align-content: start;
+    gap: 28px;
+    min-height: 0;
+    padding: 93px 24px;
+  }
 }
 
+@media (max-width: 600px) {
+  main {
+    padding: 60px 20px;
+  }
+
+  form {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "title"
+      "name"
+      "lastname"
+      "email";
+    gap: 20px;
+  }
+
+  form h2 {
+    font-size: 30px;
+  }
+
+}

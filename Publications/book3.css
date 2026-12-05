@@ -99,3 +99,176 @@ span{
     margin-left: 200px;
 }    
 }
+@media(width < 615px){
+    main{
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 20px;
+        padding: 24px 16px;
+        box-sizing: border-box;
+    }
+    .left,
+    .right{
+        display: contents;
+    }
+    .left>img{
+        order: 1;
+        width: min(100%, 300px);
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+    .left .bottom{
+        order: 2;
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+    }
+    .left .bottom img{
+        width: 56px;
+        height: auto;
+    }
+    .left .bottom img:nth-child(1){
+        margin-left: 0;
+    }
+    .right .header{
+        order: 3;
+    }
+    .right .header h3{
+        margin: 0;
+        font-size: 26px;
+        line-height: 1.2;
+    }
+    .right .header span{
+        margin-top: 8px;
+        font-size: 22px;
+    }
+    .quantity{
+        order: 4;
+    }
+    .right button{
+        order: 5;
+        width: 100%;
+        max-width: 350px;
+        align-self: center;
+    }
+    .left p{
+        order: 6;
+        width: auto;
+        margin: 0;
+    }
+    .productinfos{
+        order: 7;
+        width: 100%;
+    }
+    .productInfo span,
+    .refund span,
+    .shipping span{
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+    .productInfo .fa-plus,
+    .refund .fa-plus,
+    .shipping .fa-plus{
+        margin-left: 12px;
+    }
+}
+
+@media(width < 400px){
+    main{
+        padding: 20px 12px;
+        gap: 16px;
+    }
+    .left>img{
+        max-height: 260px;
+    }
+    .right .header h3{
+        font-size: 23px;
+    }
+}
+@media(width < 1015px){
+    main{
+        height: auto;
+        min-height: 100vh;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        align-items: stretch;
+        gap: 20px;
+        padding: 24px 16px;
+        box-sizing: border-box;
+    }
+    .left,
+    .right{
+        display: contents;
+    }
+    .left>img{
+        order: 1;
+        width: min(100%, 300px);
+        height: auto;
+        max-height: 300px;
+        object-fit: contain;
+        margin: 0 auto;
+    }
+    .left .bottom{
+        order: 2;
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+    }
+    .left .bottom img{
+        width: 56px;
+        height: auto;
+    }
+    .left .bottom img:nth-child(1){
+        margin-left: 0;
+    }
+    .right .header{
+        order: 3;
+    }
+    .right .header h3{
+        margin: 0;
+        font-size: 26px;
+        line-height: 1.2;
+    }
+    .right .header span{
+        margin-top: 8px;
+        font-size: 22px;
+    }
+    .quantity{
+        order: 4;
+    }
+    .right button{
+        order: 5;
+        width: 100%;
+        max-width: 350px;
+        align-self: center;
+    }
+    .left p{
+        order: 6;
+        width: auto;
+        margin: 0;
+    }
+    .productinfos{
+        order: 7;
+        width: 100%;
+    }
+    .productInfo span,
+    .refund span,
+    .shipping span{
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+    }
+    .productInfo .fa-plus,
+    .refund .fa-plus,
+    .shipping .fa-plus{
+        margin-left: 12px;
+    }
+}

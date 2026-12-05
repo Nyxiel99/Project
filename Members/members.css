@@ -42,7 +42,7 @@ display: flex;
 flex-direction: column;
 align-items: center;
 gap: 30px;
-padding-top: 100px;
+padding-top: 50px;
 h2{
     font-weight: 300;
     color: #0B322B;
@@ -67,5 +67,77 @@ button{
 section{
     img{
         width: 20%;
+    }
+}
+
+@media (width < 615px){
+    main{
+        height: auto;
+        min-height: calc(100vh - 150px);
+        margin-bottom: 24px;
+        justify-content: flex-start;
+        background-color: white;
+    }
+    .main{
+        width: 100%;
+        height: auto;
+        min-height: 100%;
+        background-color: white;
+    }
+    .main .text{
+        width: 100%;
+        height: 49px;
+        padding: 0;
+        align-items: stretch;
+        border-bottom: 1px solid #333;
+    }
+    .main .text > p{
+        width: 56%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 15px;
+        border-right: 1px solid #333;
+    }
+    .main .text > p .fa-angle-down{
+        margin-left: 8px;
+    }
+    .main .text .icons{
+        position: relative;
+        left: auto;
+        width: 44%;
+        display: flex;
+        align-items: center;
+        padding-left: 20px;
+    }
+    .main .text .icons .fa-list,
+    .main .text .icons span,
+    .main .text .icons .line{
+        display: none;
+    }
+    .main .text .icons .fa-sistrix{
+        position: static;
+        color: #222;
+    }
+    .main .textmain{
+        gap: 0;
+        padding: 38px 16px 0;
+    }
+    .main .textmain h2{
+        max-width: 100%;
+        font-size: 30px;
+        line-height: 1.2;
+        text-align: center;
+    }
+    .main .textmain p{
+        width: 100%;
+        max-width: 350px;
+        margin-top: 28px;
+        line-height: 1.5;
+    }
+    .main .textmain button{
+        width: 168px;
+        height: 45px;
+        margin-top: 36px;
     }
 }

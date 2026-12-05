@@ -148,8 +148,11 @@ gap: 20px;
 
     .icons{
         margin-right: 250px;
+        
     }
+
     }
+    
 
     .bottom-footer{
         width: 100%;
@@ -165,6 +168,12 @@ nav .fa-bars{
     display: none;
     padding-right: 50px;
 }
+footer .top-footer .icons i:hover{
+    color: blue;
+}
+footer .top-footer .icons .fa-youtube:hover{
+    color: red;
+}
 @media (width < 1030px) {
     nav ul{
         display: none;
@@ -178,9 +187,9 @@ nav .fa-bars{
     footer ul{
         margin: 0px;
     }
-    .fa-circle-user{
-        display: none;
-    }
+  .login{
+    display: none;
+  }
 }
 @media (width < 905px){
     footer .top-footer{
