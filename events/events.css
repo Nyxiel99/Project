@@ -100,3 +100,161 @@ h1{
             transition: 1s;
         }
     }
+
+main {
+    height: auto;
+    min-height: calc(100vh - 300px);
+    position: relative;
+    padding-bottom: 24px;
+}
+
+.event {
+    justify-content: flex-start;
+    padding: 0 0 0 25%;
+}
+
+.img {
+    position: absolute;
+    top: 50px;
+    left: 56%;
+    width: min(351px, 40%);
+    max-width: 351px;
+}
+
+.img img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.main-text {
+    width: 27%;
+    min-width: 250px;
+    max-width: 484px;
+    align-items: stretch;
+    margin: 95px 0 0 25%;
+    gap: 50px;
+}
+
+.line {
+    width: 100%;
+    margin-top: 0;
+}
+
+.Conference,
+.Lecture,
+.Museum {
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.Conference .text,
+.Lecture .text,
+.Museum .text {
+    min-width: 0;
+}
+
+.buttons {
+    align-items: center;
+    gap: 12px;
+    margin-left: auto;
+}
+
+@media (max-width: 850px) {
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        min-height: 0;
+    }
+
+    .event {
+        order: 0;
+        align-self: stretch;
+        height: 140px;
+        font-size: 28px;
+        justify-content: center;
+        padding: 0 16px;
+    }
+
+    .img {
+        order: 2;
+        position: static;
+        width: min(351px, calc(100% - 32px));
+        margin: 24px auto 0;
+    }
+
+    .main-text {
+        order: 1;
+        width: calc(100% - 32px);
+        min-width: 0;
+        max-width: 550px;
+        margin: 24px auto 0;
+        gap: 28px;
+    }
+
+    .Conference,
+    .Lecture,
+    .Museum {
+        flex-wrap: wrap;
+    }
+
+    .buttons {
+        margin-left: auto;
+    }
+}
+
+@media (max-width: 905px) {
+    footer .top-footer {
+        height: auto;
+        min-height: 150px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    footer .top-footer ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 20px;
+        margin: 0;
+        text-align: center;
+    }
+
+    footer .top-footer .icons {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin: 0;
+    }
+
+    footer .bottom-footer {
+        height: auto;
+        min-height: 75px;
+        padding: 16px 20px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 700px) {
+    nav h1 {
+        right: 0;
+        font-size: 20px;
+    }
+
+    nav .fa-bars {
+        padding-right: 12px;
+    }
+
+    .nav-bottom {
+        left: 16px;
+    }
+
+    .login {
+        right: 16px;
+    }
+}

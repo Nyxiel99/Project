@@ -400,7 +400,7 @@ main .Buy > .buy-text {
 
 main .Buy h2 {
     margin: 0;
-    font-size: clamp(48px, 12vw, 64px);
+    font-size: min(max(12vw, 48px), 64px);
 }
 
 main .Buy p {
@@ -435,7 +435,7 @@ main .Media .text {
 
 main .Media .text h3 {
     margin: 0;
-    font-size: clamp(42px, 12vw, 60px);
+    font-size: min(max(12vw, 42px), 60px);
 }
 
 main .Media .text p {
@@ -533,7 +533,7 @@ main .Background {
 main .Background img {
     display: block;
     width: 100%;
-    height: clamp(180px, 65vw, 300px);
+    height: min(max(65vw, 180px), 300px);
     object-fit: cover;
 }
 
@@ -675,7 +675,7 @@ main .Buy > .buy-text {
 
 main .Buy h2 {
     margin: 0;
-    font-size: clamp(48px, 12vw, 64px);
+    font-size: min(max(12vw, 48px), 64px);
 }
 
 main .Buy p {
@@ -710,7 +710,7 @@ main .Media .text {
 
 main .Media .text h3 {
     margin: 0;
-    font-size: clamp(42px, 12vw, 60px);
+    font-size: min(max(12vw, 42px), 60px);
 }
 
 main .Media .text p {
@@ -808,7 +808,7 @@ main .Background {
 main .Background img {
     display: block;
     width: 100%;
-    height: clamp(180px, 65vw, 300px);
+    height: min(max(65vw, 180px), 300px);
     object-fit: cover;
 }
 

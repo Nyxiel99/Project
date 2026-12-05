@@ -2,7 +2,8 @@ main{
     display: flex;
     flex-direction: column;
     gap: 20px;
-    height: 80vh;
+    height: auto;
+    min-height: 80vh;
     background-color: #E9E6DF;
 
     .Articles{
@@ -19,18 +20,286 @@ main{
             color: #BE6D54;
         }
     }
+}
 
-     p{
+@media (max-width: 900px) {
+    body {
+        main {
+            height: auto;
+            min-height: calc(100vh - 300px);
+            padding-bottom: 24px;
+        }
+
+        main .Articles {
+            height: 140px;
+            padding: 0 16px;
+            font-size: 26px;
+        }
+
+        main > p {
+            width: 100%;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 0 16px;
+            line-height: 1.5;
+        }
+
+        main > .main {
+            width: calc(100% - 32px);
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 16px;
+            min-width: 0;
+        }
+
+        main > .main > .files {
+            padding: 0 0 16px;
+        }
+
+        main > .main > .files .head {
+            flex-direction: column;
+            align-items: stretch;
+            gap: 12px;
+        }
+
+        main > .main > .files .head p {
+            width: 100%;
+            margin: 0;
+            font-size: 18px;
+        }
+
+        main > .main > .files .head .search {
+            width: 100%;
+            padding: 8px 0;
+        }
+
+        main > .main > .main {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            min-width: 0;
+            margin: 0;
+            padding: 0;
+            gap: 0;
+            background: transparent;
+        }
+
+        main > .main > .main > .item-name,
+        main > .main > .main > ul,
+        main > .main > .main > .line {
+            display: none;
+        }
+
+        main > .main > .main .Art,
+        main > .main > .main .Academic {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto auto;
+            grid-template-rows: auto auto;
+            align-items: center;
+            gap: 12px 10px;
+            width: 100%;
+            height: auto;
+            min-width: 0;
+            margin-bottom: 12px;
+            padding: 16px 12px;
+            border: 1px solid #D5D5D5;
+            border-radius: 0;
+            background: #fff;
+            font-size: 14px;
+        }
+
+        main > .main > .main .checkbox {
+            display: none;
+        }
+
+        main > .main > .main .folder {
+            grid-column: 1 / 3;
+            grid-row: 1;
+            grid-template-columns: 28px minmax(0, 1fr);
+            min-width: 0;
+        }
+
+        main > .main > .main .folder i {
+            font-size: 24px;
+        }
+
+        main > .main > .main .folder p {
+            width: 100%;
+            margin: 0;
+            overflow-wrap: anywhere;
+        }
+
+        main > .main > .main .folder p:nth-child(2) {
+            font-size: 16px;
+            line-height: 1.2;
+        }
+
+        main > .main > .main .folder p:nth-child(3) {
+            margin-top: 4px;
+            font-size: 14px;
+        }
+
+        main > .main > .main .Art .folder p:nth-child(2)::after {
+            content: "1 item";
+            display: block;
+            margin-top: 4px;
+            font-size: 14px;
+            color: #414141;
+        }
+
+        main > .main > .main .date {
+            grid-column: 1;
+            grid-row: 2;
+            min-width: 0;
+        }
+
+        main > .main > .main .views {
+            grid-column: 2;
+            grid-row: 2;
+        }
+
+        main > .main > .main .star {
+            grid-column: 3;
+            grid-row: 2;
+            justify-self: end;
+            gap: 6px;
+            white-space: nowrap;
+        }
+
+        main > .main > .main .member {
+            display: none;
+        }
+
+        main > .main > .main .date p,
+        main > .main > .main .views p {
+            width: auto;
+            margin: 0;
+            white-space: nowrap;
+        }
+
+        main > .main > .main .date p::before {
+            content: none;
+        }
+
+        main > .main > .main .views p::before {
+            content: "· ";
+        }
+
+        main > .main > .main .views p::after {
+            content: " views";
+        }
+
+        main > .main > .main .star span::before {
+            content: none;
+        }
+
+        main > .main > .main .dots {
+            grid-column: 3;
+            grid-row: 1;
+            justify-self: end;
+            align-self: start;
+        }
+
+        footer .top-footer {
+            height: auto;
+            min-height: 150px;
+            flex-direction: column;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        footer .top-footer ul {
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px 20px;
+            margin: 0;
+            text-align: center;
+        }
+
+        footer .top-footer .icons {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin: 0;
+        }
+
+        footer .bottom-footer {
+            height: auto;
+            min-height: 75px;
+            padding: 16px 20px;
+            text-align: center;
+        }
+    }
+}
+
+@media (max-width: 500px) {
+    body {
+        main .Articles {
+            height: 120px;
+            font-size: 24px;
+        }
+
+        main > .main {
+            width: calc(100% - 24px);
+            padding: 12px;
+        }
+
+        main > .main > .main .Art,
+        main > .main > .main .Academic {
+            padding: 16px 10px;
+            font-size: 13px;
+        }
+
+        main > .main > .main .folder p:nth-child(2) {
+            font-size: 15px;
+        }
+
+        main > .main > .main .folder p:nth-child(3),
+        main > .main > .main .Art .folder p:nth-child(2)::after {
+            font-size: 13px;
+        }
+
+        main > .main > .main .folder {
+            grid-template-columns: 24px minmax(0, 1fr);
+        }
+
+        main > .main > .main .folder i {
+            font-size: 21px;
+        }
+
+        nav h1 {
+            right: 0;
+            font-size: 18px;
+        }
+
+        nav .fa-bars {
+            padding-right: 12px;
+        }
+
+        .nav-bottom {
+            left: 16px;
+        }
+
+        .login {
+            right: 16px;
+        }
+    }
+}
+
+main {
+    p {
         width: 80%;
         margin: 0 auto;
     }
 
-     .main{
+    .main {
         display: block;
-        width: 90%;
-        margin-left: 100px ;
+        width: min(90%, 1200px);
+        margin: 0 auto;
         padding-top: 20px;
         background-color: white;
+        min-width: 0;
 
          .files{
             padding: 0 20px 20px;
@@ -62,8 +331,11 @@ main{
 
         .main{
             display: grid;
-            grid-template-columns: 30px 2fr repeat(4, 1fr) 30px;
+            grid-template-columns: 30px minmax(0, 2fr) repeat(4, minmax(0, 1fr)) 30px;
             align-items: center;
+            width: 100%;
+            min-width: 0;
+            margin: 0;
             padding: 0 10px;
            
 
@@ -139,9 +411,10 @@ main{
             .Art{
                 display: grid;
                 grid-column: 1 / -1;
-                grid-template-columns: 30px 2fr repeat(4, 1fr) 30px;
+                grid-template-columns: 30px minmax(0, 2fr) repeat(4, minmax(0, 1fr)) 30px;
                 align-items: center;
                 height: 98px;
+                min-width: 0;
                 border-bottom: 1px solid #D5D5D5;
                 font-size: 14px;
             }
@@ -149,9 +422,10 @@ main{
             .Academic{
                 display: grid;
                 grid-column: 1 / -1;
-                grid-template-columns: 30px 2fr repeat(4, 1fr) 30px;
+                grid-template-columns: 30px minmax(0, 2fr) repeat(4, minmax(0, 1fr)) 30px;
                 align-items: center;
                 height: 98px;
+                min-width: 0;
                 border-bottom: 1px solid #D5D5D5;
                 font-size: 14px;
                
@@ -159,8 +433,9 @@ main{
 
             .folder{
                 display: grid;
-                grid-template-columns: 36px 1fr;
+                grid-template-columns: 36px minmax(0, 1fr);
                 align-items: center;
+                min-width: 0;
 
                 i{
                     grid-column: 1;
