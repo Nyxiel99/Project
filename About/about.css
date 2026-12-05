@@ -7,7 +7,15 @@
     padding: 25px 12%;
     background-color: #0B322B;
 }
+@keyframes About{
+  0% {
+    top: -1200%;
+  }
 
+  100% {
+    top: 0;
+  }
+}
 .photo h1 {
     width: 550px;
     margin: 0;
@@ -23,6 +31,7 @@
     max-width: 420px;
     height: 507px;
     object-fit: cover;
+    animation: About 1s;
 }
 
 .text {
@@ -32,6 +41,7 @@
     width: 40%;
     max-width: 600px;
     margin: 80px 0 50px 12%;
+
 }
 
 .bio strong{

@@ -6,6 +6,15 @@ main{
     gap: 10px;
     background-color:#E9E6DF;
 }
+@keyframes Login {
+    0%{
+        margin-bottom: 400%;
+    }
+
+    100%{
+        margin: 0;
+    }
+}
 form{
     display: flex;
     flex-direction: column;
@@ -14,6 +23,7 @@ form{
     gap: 20px;
     height: 50%;
     width: 30%;
+    animation: Login 1s;
 
     h1{
         font-weight: 300;
@@ -31,6 +41,7 @@ form{
         background-color: #BE6D54;
         color: white;
         height: 30px;
+        cursor: pointer;
     }
     input{
         margin-top: 10px;
@@ -46,6 +57,7 @@ section{
     img{
         width: 500px;
         border-radius: 10px;
+        animation: Login 1s;
     }
 }
 .fa-facebook{

@@ -1,9 +1,18 @@
+*{
+  font-family: 'Times New Roman', Times, serif;
+}
+
 main {
   display: flex;
   flex-direction: column;
   gap: 20px;
   align-items: center;
   background-color: #e9e6df;
+
+}
+@font-face {
+  font-family: Grotesk;
+  src: url("/Fonts/SpaceGrotesk-Regular.ttf");
 }
 .main {
   background-color: white;
@@ -158,7 +167,6 @@ p{
 .icons{
     display: flex;
     gap: 20px;
-    margin-top: 5px;
     .fa-heart{
         margin-left: 190px;
         color: red;
