@@ -185,6 +185,7 @@ footer .top-footer .icons .fa-youtube:hover{
     }
 .fa-bars{
     display: unset !important;
+    cursor: pointer;
 }
  .login a{
     z-index: -10;
