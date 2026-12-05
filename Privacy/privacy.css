@@ -1,0 +1,44 @@
+main{
+    height: 100vh;
+    background-color: #F5F3EE;
+}
+.privacy{
+    height: 170px;
+    width: 100%;
+    background-color: #0B322B;
+    color: #BE6D54;
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.texts{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.policy{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    h3{
+        color: #0B322B;
+    }
+    p{
+        width: 500px;
+
+    }
+}
+.safety{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+    p{
+        width: 500px;
+    }
+}

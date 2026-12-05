@@ -178,9 +178,9 @@ nav .fa-bars{
     footer ul{
         margin: 0px;
     }
-}
-@media (width < 500px) {
-
+    .fa-circle-user{
+        display: none;
+    }
 }
 @media (width < 905px){
         footer .top-footer ul{

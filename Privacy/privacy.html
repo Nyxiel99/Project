@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+      integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="privacy.css">
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#Katherine"><h1>Katherine H.Gilbert PhD</h1></a>
+        <ul>
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="/About/about.html">About</a></li>
+          <li><a href="/Publications/publications.html">Publications</a></li>
+          <li><a href="/Media/media.html">Media</a></li>
+          <li><a href="/Blog/blog.html">Blog</a></li>
+          <li><a href="/events/events.html">Events</a></li>
+          <li><a href="/Articles/articles.html">Articles</a></li>
+          <li><a href="/Contact/contact.html">Contact</a></li>
+          <li class="More">More</li>
+          <li class="Members"><a href="/Members/members.html">Members</a></li>
+        </ul>
+        <i onclick="mobile.classList.add('show')" class="fa-solid fa-bars"></i>
+      </nav>
+
+      <ul id="mobile" class="mobile">
+        <a href="/login/login.html">
+          <i class="fa-solid fa-circle-user"></i>Login</a
+        >
+        <li><a href="/index.html">Home</a></li>
+        <li><a href="About/about.html">About</a></li>
+        <li><a href="/Publications/publications.html">Publications</a></li>
+        <li><a href="/Media/media.html">Media</a></li>
+        <li><a href="Blog/blog.html">Blog</a></li>
+        <li><a href="/events/events.html">Events</a></li>
+        <li><a href="/Articles/articles.html">Articles</a></li>
+        <li><a href="/Contact/contact.html">Contact</a></li>
+        <li><a href="/Members/members.html">Members</a></li>
+        <i onclick="mobile.classList.remove('show')" class="fa-solid fa-x"></i>
+      </ul>
+      <div class="nav-line"></div>
+      <div class="nav-bottom">
+        <p>Department of History Greenhill University, CA</p>
+      </div>
+      <div class="login">
+        <a href="/login/login.html">
+          <i class="fa-solid fa-circle-user"></i>Login</a
+        >
+        <i class="fa-solid fa-bag-shopping"></i>
+      </div>
+    </header>
+    <main>
+      <section class="privacy">
+        <h2>Privacy Policy.</h2>
+      </section>
+      <section class="texts">
+        <div class="policy">
+          <h3>Privacy Policy</h3>
+          <p>
+            We collect basic contact and order details when you place an order
+            or reach out to us, using trusted third-party payment providers to
+            verify payments securely. After a completed purchase, we contact you
+            only about order updates or support requests.
+          </p>
+          <p>
+            Protecting your personal information is a priority for us, so we
+            store data securely and limit access to what is needed. If you have
+            questions or want to update your details, reach out anytime and we
+            will gladly help!
+          </p>
+        </div>
+        <div class="safety">
+          <h3>Safety Security</h3>
+          <p>
+            We rely on secure connections and verified third-party payment
+            gateways to protect your checkout and account activity. We collect
+            only essential data to process orders, and we follow up after
+            purchase solely for confirmation or assistance.
+          </p>
+          <p>
+            Keeping your account and transactions safe matters deeply to us, so
+            we maintain clear safeguards and straightforward practices. Contact
+            our team whenever you spot unusual activity or need help protecting
+            your access!
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="top-footer">
+        <ul>
+          <li><a href="">Store Policy</a></li>
+          <li><a href="">Shipping & Returns</a></li>
+          <li><a href="">FAQ</a></li>
+        </ul>
+
+        <div class="icons">
+          <a href=""> <i class="fa-brands fa-facebook-f"></i> </a>
+          <a href=""> <i class="fa-brands fa-linkedin-in"></i> </a>
+          <a href=""> <i class="fa-brands fa-twitter"></i> </a>
+          <a href=""> <i class="fa-brands fa-youtube"></i> </a>
+        </div>
+      </div>
+
+      <div class="bottom-footer">
+        <p>© 2035 by Katherine H. Gilbert PhD. Powered and secured by Wix</p>
+      </div>
+    </footer>
+    <script>
+      window.addEventListener("resize", function () {
+        if (window.innerWidth >= 1140) {
+          document.getElementById("mobile").classList.remove("show");
+        }
+      });
+    </script>
+  </body>
+</html>

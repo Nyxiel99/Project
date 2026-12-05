@@ -72,3 +72,84 @@ gap: 20px;
     margin-top: 20px;
     }
 }
+
+@media (max-width: 900px) {
+    main {
+        height: auto;
+        min-height: 83vh;
+    }
+
+    .top {
+        height: auto;
+        min-height: 140px;
+        padding-inline: 8%;
+    }
+
+    .Contact {
+        padding-right: 0;
+    }
+
+    form {
+        width: 80%;
+        padding-inline: 24px;
+    }
+}
+
+@media (max-width: 700px) {
+    .top {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px 32px;
+        padding: 24px 32px;
+    }
+
+    .top > div {
+        flex: 1 1 160px;
+    }
+
+    .top .icons {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    form {
+        width: 90%;
+    }
+}
+
+@media (max-width: 500px) {
+    .Contact {
+        height: 110px;
+        font-size: 26px;
+    }
+
+    .top {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+        padding: 24px 16px;
+        text-align: center;
+    }
+
+    .top > div {
+        flex: none;
+    }
+
+    form {
+        width: 100%;
+        height: auto;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        padding-inline: 24px;
+        padding-bottom: 24px;
+    }
+
+    .Message {
+        grid-column: 1;
+    }
+
+    .Message button {
+        max-width: 100%;
+    }
+}

@@ -7,7 +7,6 @@ main{
       width: 100%;
     background-color:#0B322B;
     height: 200px;
-    /* padding: 25px 500px; */
     display: flex;
     justify-content: center;
     align-items: center;
@@ -268,10 +267,8 @@ p{
         display: none;
      }
 
-@media (max-width: 700px) {
-    main {
-        height: auto;
-    }
+@media (width < 1025px) {
+
 
     .Media {
         height: 140px;
@@ -298,12 +295,12 @@ p{
     .videos .mainvideo video {
         display: block;
         width: 100%;
-        aspect-ratio: 16 / 9;
+ margin-top: 200px;
         object-fit: cover;
     }
 
     .videos .mainvideo .playbutton {
-        top: 50%;
+        top: 70%;
         right: auto;
         left: 50%;
         transform: translate(-50%, -50%);
@@ -311,6 +308,7 @@ p{
 
     .videos .mainvideo .playbutton button {
         width: 120px;
+        margin-top: 200px;
     }
 
     .videos .bottomvideos {
@@ -347,15 +345,12 @@ p{
         padding: 12px 20px;
         text-align: center;
     }
-}
-@media (max-width: 1000px) {
-    main {
-        height: auto;
-    }
+
 
     .Media {
         height: 140px;
         padding: 20px;
+        
     }
 
     .Media h1 {
@@ -373,13 +368,16 @@ p{
     .videos .mainvideo {
         width: 100%;
         max-width: 800px;
+        align-items: center;
+        justify-content: center;
     }
 
     .videos .mainvideo video {
         display: block;
         width: 100%;
-        aspect-ratio: 16 / 9;
         object-fit: cover;
+        align-items: center;
+        justify-content: center;
     }
 
     .videos .mainvideo .playbutton {
@@ -409,10 +407,10 @@ p{
         width: 100%;
         flex-wrap: wrap;
         justify-content: center;
-        gap: 8px 12px;
+        gap: 8px ;
         margin: 0;
         text-align: center;
-        font-size: min(max(4vw, 12px), 16px);
+      
     }
 
     footer .top-footer .icons {
@@ -427,4 +425,6 @@ p{
         padding: 12px 20px;
         text-align: center;
     }
+
+
 }

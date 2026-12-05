@@ -162,11 +162,109 @@ background-position: center;
 }
 }
 
-@media (max-width: 700px) {
+@media (width < 700px) {
     .blog {
         height: 140px;
         padding: 16px;
-        font-size: min(max(9vw, 32px), 40px);
+        text-align: center;
+    }
+
+    .posts {
+        width: calc(100% - 32px);
+        margin: 8px 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .posts ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+        text-align: center;
+    }
+
+    .Girl,
+    .Pumpkin,
+    .Buildings {
+        width: calc(100% - 32px);
+        max-width: 520px;
+        height: auto;
+        margin: 0;
+        flex-direction: column;
+    }
+
+    .Girl .left,
+    .Pumpkin .left,
+    .Buildings .left {
+        flex: none;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        min-width: 0;
+        overflow: hidden;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .Girl .right,
+    .Pumpkin .right,
+    .Buildings .right {
+        justify-content: center;
+        width: 100%;
+        margin: 0;
+        padding: 24px 20px;
+        text-align: center;
+    }
+
+    .Girl .right h1,
+    .Pumpkin .right h1,
+    .Buildings .right h1 {
+        font-size: min(max(6vw, 22px), 28px);
+    }
+
+    .Girl .right p,
+    .Pumpkin .right p,
+    .Buildings .right p {
+        margin-top: 12px;
+        line-height: 1.5;
+    }
+
+    footer .top-footer {
+        height: auto;
+        min-height: 150px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    footer .top-footer ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 20px;
+        margin: 0;
+        text-align: center;
+    }
+
+    footer .top-footer .icons {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin: 0;
+    }
+
+    footer .bottom-footer {
+        height: auto;
+        min-height: 75px;
+        padding: 16px 20px;
+        text-align: center;
+    }
+}
+@media (width < 900px) {
+    .blog {
+        height: 140px;
+        padding: 16px;
         text-align: center;
     }
 
