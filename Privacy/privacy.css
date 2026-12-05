@@ -1,4 +1,8 @@
 main{
+    display: flex;
+    flex-direction: column;
+
+    gap: 20px;
     height: 100vh;
     background-color: #F5F3EE;
 }
@@ -18,27 +22,31 @@ main{
     height: 100%;
     width: 100%;
     gap: 20px;
-    justify-content: center;
     align-items: center;
+   
 }
 .policy{
     display: flex;
     flex-direction: column;
     gap: 20px;
+    
     h3{
         color: #0B322B;
+        font-size: 25px;
     }
-    p{
-        width: 500px;
-
+  p{
+        max-width: 500px;
     }
 }
 .safety{
     display: flex;
     flex-direction: column;
     gap: 20px;
-    
+    h3{
+        color: #0B322B;
+        font-size: 25px;
+    }
     p{
-        width: 500px;
+        max-width: 500px;
     }
 }
